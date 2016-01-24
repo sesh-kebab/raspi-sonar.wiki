@@ -5,4 +5,4 @@ Todo:
 - Merge to master
 - Update npm
 
-Final step - prepare pull request for raspi-io integrating rasps-sonar.
+Final step - prepare pull request for [raspi-io](https://github.com/nebrius/raspi-io) integrating [raspi-sonar](https://github.com/sesh-kebab/raspi-sonar).
