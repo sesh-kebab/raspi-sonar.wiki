@@ -1,9 +1,12 @@
 Welcome to the raspi-sonar wiki!
 
-Todo (0.0.3):
+#Todo (1.0.0):
+- Make necessary changes to integrate into (raspi-io)[https://github.com/nebrius/raspi-io]
+
+####Completed (0.0.3):
 - Use a single pin for both Trigger and Signal pins of the Ultrasonic sensor
 
-Completed (0.0.2):
+####Completed (0.0.2):
 - Complete writing code to interact with the Ultrasonic sensor
 - Merge to master
 - Update nam
