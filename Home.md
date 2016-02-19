@@ -1,6 +1,6 @@
 Welcome to the raspi-sonar wiki!
 
-**Todo (1.0.0):**
+**Completed (1.0.0):**
 - Make necessary changes to integrate into [raspi-io](https://github.com/nebrius/raspi-io)
 
 **Completed (0.0.3):**
